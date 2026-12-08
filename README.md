@@ -6,7 +6,7 @@ Video URL:https://youtu.be/KdhWgDcOONk?si=FGo4OIyE3EpVMruO
 
 OVERVIEW
 
-Who Killed Cole Hill? is a five-act, choice-driven murder mystery visual novel inspired by small-town detective dramas. You play as an outside detective brought in to investigate the midnight shooting of 17-year-old Cole Hill behind Tia's Diner. With shell casings pointing to a department-issue 9mm, every suspect—from Cole's grieving mother on the force to his politically ambitious father and his friends at the diner—has both a motive and potential access to a police weapon.
+Who Killed Cole Hill? is a five-act, choice-driven murder mystery visual novel inspired by small-town detective dramas. You play as an outside detective brought in to investigate the midnight shooting of 17-year-old Cole Hill 
 
 CHALLENGES & HOW I OVERCAME THEM
 Because I don't draw I used a character pack for renpy instead.
